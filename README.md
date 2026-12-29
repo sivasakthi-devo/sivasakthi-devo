@@ -1,12 +1,12 @@
-<!-- =============== HEADER =============== -->
+<!-- =============== ANIMATED HEADER =============== -->
 
 <div align="center">
 
-# SIVASAKTHI M
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=2500&pause=1000&color=FF3030&center=true&vCenter=true&width=650&height=70&lines=SIVASAKTHI+M" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=700&color=FF3030&center=true&vCenter=true&width=850&height=55&lines=Aspiring+VLSI+Designer;IoT+Enthusiast;Aspiring+Full+Stack+Developer;Web+Development+Learner;Embedded+Systems+Enthusiast;C+Programmer;Java+Programmer;Verilog+HDL+Learner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=1000&color=FF3030&center=true&vCenter=true&width=500&height=40&lines=EXPLORE.+BUILD.+INNOVATE." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=1000&color=FF3030&center=true&vCenter=true&width=500&height=40&lines=EXPLORE.;BUILD.;INNOVATE." />
 
 </div>
 
