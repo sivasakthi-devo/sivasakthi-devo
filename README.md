@@ -1,234 +1,187 @@
 <div align="center">
 
-<!-- PREMIUM BLACK & NEON RED PROFILE BANNER -->
+<img src="assets/profile.jpg" width="180" alt="Sivasakthi M"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0b0b0f&text=SIVASAKTHI%20M&fontColor=ff3030&fontSize=52&fontAlignY=40&animation=fadeIn&desc=ENGINEERING%20STUDENT%20%7C%20TECH%20ENTHUSIAST&descAlignY=67&descSize=15" width="100%" alt="Sivasakthi M Banner"/>
+# <span style="color:#FF6B75;">SIVASAKTHI M</span>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=FF3030&center=true&vCenter=true&width=760&lines=Engineering+Student;Exploring+AI+%26+Software+Development;Explore.+Build.+Innovate.;Learning+Embedded+C+%26+Electronics" alt="Animated Developer Tagline"/>
+### ECE STUDENT | TECH ENTHUSIAST
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=800&color=FF8E9E&center=true&vCenter=true&width=650&lines=Explore.+Build.+Innovate.;Aspiring+VLSI+Engineer;Embedded+Systems+Enthusiast;IoT+Technology+Explorer;Turning+Ideas+Into+Innovation" alt="Animated typing"/>
+
+### ✨ Explore. Build. Innovate.
+
+<a href="https://github.com/sivasakthi-devo">
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-171717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://linkedin.com/in/sivasakthi-m-20735a3a8">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
 <br/>
 
-<a href="https://github.com/sivasakthi-devo">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sivasakthi-m-20735a3a8">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-171717?style=for-the-badge&logo=linkedin&logoColor=ff3030" alt="LinkedIn"/>
-</a>
-
-<a href="https://leetcode.com/u/siva0607/">
-<img src="https://img.shields.io/badge/LEETCODE-PROFILE-171717?style=for-the-badge&logo=leetcode&logoColor=ff3030" alt="LeetCode"/>
-</a>
-
-<a href="mailto:siva76543267@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-171717?style=for-the-badge&logo=gmail&logoColor=ff3030" alt="Email"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=sivasakthi-devo&label=PROFILE%20VIEWS&color=ff3030&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=sivasakthi-devo&label=PROFILE+VIEWS&color=ff6b75&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 🔴 ABOUT ME
+## 👨‍💻 ABOUT ME
 
-<div align="center">
+Hello! I'm **Sivasakthi M**, an Electronics and Communication Engineering student passionate about technology, engineering and innovation.
 
-### Curious Mind. Creative Ideas. Continuous Growth.
-
-</div>
-
-Hello! I'm **Sivasakthi M**, a third-year **B.E. Electronics and Communication Engineering** student at **J.J. College of Engineering and Technology**, Tamil Nadu, India.
-
-I'm passionate about exploring the intersection of **Artificial Intelligence, Software Development, Embedded Systems, and Electronics**.
-
-I enjoy strengthening my programming fundamentals, exploring new technologies, solving technical challenges, and transforming ideas into practical projects.
-
-- 🎓 Pursuing B.E. Electronics and Communication Engineering
-- 💻 Learning C Programming, Embedded C, SQL, and Python
-- 🤖 Exploring Artificial Intelligence and Software Development
-- 🔌 Interested in Embedded Systems and Electronics Circuit Design
-- 🛠️ Exploring PCB Design using KiCad
-- 📣 Interested in Digital Marketing
-- 🌱 Continuously improving my technical and problem-solving skills
-- 🏆 Special Prize Medal — UI/UX Category, PMIST University Hackathon
+- 🎓 Pre-final-year ECE Student.
+- 🏫 J.J. College of Engineering and Technology.
+- 💻 Interested in VLSI Design.
+- 🔌 Interested in Embedded Systems.
+- 🌐 IoT Enthusiast.
+- 🌱 Currently learning Verilog HDL.
+- 🚀 Exploring innovative real-world projects.
+- 🎯 Aspiring VLSI and Embedded Systems Engineer.
 
 ---
 
 ## 🎓 EDUCATION
 
-<div align="center">
+**J.J. College of Engineering and Technology**
 
-### J.J. COLLEGE OF ENGINEERING AND TECHNOLOGY
-
-**Bachelor of Engineering**
-
-Electronics and Communication Engineering
-
-**3rd Year** | Tamil Nadu, India
-
-</div>
-
----
-
-## 🛠️ TECHNICAL SKILLS
-
-<div align="center">
-
-### 💻 Programming Languages
-
-<img src="https://skillicons.dev/icons?i=c,python&theme=dark" alt="Programming Languages"/>
-
-### 🗄️ Database Technologies
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database Technologies"/>
-
-### 🔧 Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Development Tools"/>
-
-</div>
-
-### ⚡ Electronics & Embedded Systems
-
-- Embedded C Programming
-- Electronics Circuit Design
-- KiCad PCB Design
-- Microcontroller Programming Concepts
-
-### 📣 Additional Interests
-
-- Digital Marketing
-- Artificial Intelligence
-- UI/UX Design
+| Qualification | Details |
+|---|---|
+| Degree | B.E. |
+| Department | Electronics and Communication Engineering |
+| Expected Graduation | 2028 |
+| CGPA | 8.49/10 |
+| Class XII | 86% |
+| Class X | 86% |
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## ⚡ TECHNICAL SKILLS
+
+### Programming Languages
 
 <div align="center">
-
-### 🏙️ Hyperlocal Services Marketplace
-
+<img src="https://skillicons.dev/icons?i=c,java" />
 </div>
 
-A project focused on a hyperlocal services marketplace.
+### Tools & Technologies
 
-<a href="https://github.com/sivasakthi-devo/Hyperlocal-services-marketplace">
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,js" />
+</div>
 
-<img src="https://img.shields.io/badge/PROJECT-Hyperlocal%20Services%20Marketplace-171717?style=for-the-badge&logo=github&logoColor=ff3030" alt="Hyperlocal Services Marketplace"/>
+### Currently Learning
 
-</a>
+- Verilog HDL
+- Embedded Systems
+- VLSI Design
+- Internet of Things (IoT)
 
-**Repository:** [Hyperlocal-services-marketplace](https://github.com/sivasakthi-devo/Hyperlocal-services-marketplace)
+---
+
+## 🚀 PROJECTS
+
+### 1. NEXORA
+- Project development and innovation.
+- Exploring technology-based solutions.
+
+### 2. Hyperlocal Services Marketplace
+- Platform connecting customers with local service providers.
+- Backend: Java and Spring Boot.
+- Frontend: React.
+- Database: PostgreSQL.
+
+### 3. Home Services Booking App
+- Household issue reporting and plumber booking platform.
+- Designed to connect users with available service providers.
+
+### 4. Personal AI Chatbot
+- Personal chatbot designed to answer user queries.
+
+### 5. To-Do List Application
+- Task management application for organizing daily activities.
+
+---
+
+## 💼 INTERNSHIPS
+
+- **Codomax** – Web Development Internship.
+- **Codenova** – App Development Internship.
+- **CodeAlpha** – Java Programming Internship.
+
+---
+
+## 📜 CERTIFICATIONS
+
+- Java Programming Fundamentals – Infosys Springboard.
+- C Programming Fundamentals – Infosys.
+- Python Programming Fundamentals – Cisco.
+- Prompt Engineering.
 
 ---
 
 ## 🏆 ACHIEVEMENTS
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/PMIST%20UNIVERSITY%20HACKATHON-SPECIAL%20PRIZE%20MEDAL-171717?style=for-the-badge&logo=hackclub&logoColor=ff3030" alt="Hackathon Achievement"/>
-
-### 🥇 Special Prize Medal — UI/UX Category
-
-</div>
-
-Recognized for achievement in the UI/UX Category at the PMIST University Hackathon.
+- 🥇 First Prize – Paper Presentation, SYNTRO NIX'26 International Level Technical Symposium, E.G.S. Pillay Engineering College.
+- 🥈 Second Prize – Technical Quiz, MP-CYNDRAX 2026 National-Level Symposium, Maruthupandiyar College.
 
 ---
 
-## 💡 CURRENT LEARNING JOURNEY
+## 🔬 WORKSHOPS
 
-<div align="center">
-
-| Learning Area | Focus |
-|---|---|
-| C Programming | Programming Fundamentals & Logic Building |
-| Embedded C | Bitwise Operations & Embedded Concepts |
-| SQL | Database Management & Queries |
-| Python | Programming & AI Foundations |
-| Electronics | Circuit Design & PCB Development |
-| Git & GitHub | Version Control & Project Management |
-
-</div>
+- Hands-on Training on PCB Making and Layout Design.
+- LLM in Practice: Text Generation, Fine-Tuning and Workflow Automation.
+- LangChain and n8n.
 
 ---
 
-## 💻 LEETCODE
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<a href="https://leetcode.com/u/siva0607/">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sivasakthi-devo&show_icons=true&theme=radical&hide_border=true&title_color=FF6B75&icon_color=FF8E9E"/>
 
-<img src="https://leetcard.jacoblin.cool/siva0607?theme=dark&font=Fira%20Code&ext=heatmap" width="100%" alt="LeetCode Statistics"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivasakthi-devo&layout=compact&theme=radical&hide_border=true"/>
 
-</a>
+<br/><br/>
 
-<a href="https://leetcode.com/u/siva0607/">
-
-<img src="https://img.shields.io/badge/LEETCODE-VISIT%20PROFILE-171717?style=for-the-badge&logo=leetcode&logoColor=ff3030" alt="LeetCode Profile"/>
-
-</a>
+<img width="65%" src="https://streak-stats.demolab.com?user=sivasakthi-devo&theme=radical&hide_border=true"/>
 
 </div>
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 🐍 CONTRIBUTION SNAKE ANIMATION
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sivasakthi-devo&show_icons=true&theme=dark&bg_color=0b0b0f&title_color=ff3030&text_color=f3f4f6&icon_color=ff3030&hide_border=true" width="100%" alt="GitHub Stats"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sivasakthi-devo&theme=dark&background=0b0b0f&ring=ff3030&fire=ff3030&currStreakLabel=ff3030&hide_border=true" width="100%" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivasakthi-devo&layout=compact&theme=dark&bg_color=0b0b0f&title_color=ff3030&text_color=f3f4f6&hide_border=true" width="100%" alt="Top Languages"/>
+<img src="https://raw.githubusercontent.com/sivasakthi-devo/sivasakthi-devo/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
 
 </div>
 
 ---
 
-## 🐍 CONTRIBUTION JOURNEY
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
-
-</div>
-
----
-
-## 📬 LET'S CONNECT
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
 <a href="https://github.com/sivasakthi-devo">
-<img src="https://img.shields.io/badge/GITHUB-PROFILE-171717?style=for-the-badge&logo=github&logoColor=ff3030" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.linkedin.com/in/sivasakthi-m-20735a3a8">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-171717?style=for-the-badge&logo=linkedin&logoColor=ff3030" alt="LinkedIn"/>
+<a href="https://linkedin.com/in/sivasakthi-m-20735a3a8">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://leetcode.com/u/siva0607/">
-<img src="https://img.shields.io/badge/LEETCODE-PROFILE-171717?style=for-the-badge&logo=leetcode&logoColor=ff3030" alt="LeetCode"/>
-</a>
+</div>
 
-<a href="mailto:siva76543267@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-SAY%20HELLO-171717?style=for-the-badge&logo=gmail&logoColor=ff3030" alt="Email"/>
-</a>
+---
 
-<br/><br/>
+<div align="center">
 
-### EXPLORE · BUILD · INNOVATE
+### 💡 EXPLORE. BUILD. INNOVATE.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=80&color=0b0b0f" width="100%" alt="Footer Banner"/>
+**Thanks for visiting my GitHub profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF416C,100:FF8E9E&height=120&section=footer" width="100%"/>
 
 </div>
