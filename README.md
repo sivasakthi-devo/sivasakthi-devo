@@ -1,25 +1,31 @@
 <div align="center">
 
-<img src="assets/profile.jpg" width="180" alt="Sivasakthi M"/>
+<img
+src="https://raw.githubusercontent.com/sivasakthi-devo/sivasakthi-devo/main/assets/profile.jpg"
+width="180"
+alt="Sivasakthi M"
+style="border-radius:50%; border:4px solid #ff3030;"
+/>
 
-# <span style="color:#FF6B75;">SIVASAKTHI M</span>
+# <span style="color:#FF3030;">SIVASAKTHI M</span>
 
 ### ECE STUDENT | TECH ENTHUSIAST
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=800&color=FF8E9E&center=true&vCenter=true&width=650&lines=Explore.+Build.+Innovate.;Aspiring+VLSI+Engineer;Embedded+Systems+Enthusiast;IoT+Technology+Explorer;Turning+Ideas+Into+Innovation" alt="Animated typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2000&pause=700&color=FF3030&center=true&vCenter=true&width=650&lines=Explore.+Build.+Innovate.;Aspiring+VLSI+Engineer;Embedded+Systems+Enthusiast;IoT+Technology+Explorer;Turning+Ideas+Into+Innovation" />
 
-### ✨ Explore. Build. Innovate.
+### <span style="color:#FF4545;">✦ Explore. Build. Innovate. ✦</span>
 
 <a href="https://github.com/sivasakthi-devo">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW-171717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-black?style=for-the-badge&logo=github"/>
 </a>
+
 <a href="https://linkedin.com/in/sivasakthi-m-20735a3a8">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-red?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=sivasakthi-devo&label=PROFILE+VIEWS&color=ff6b75&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=sivasakthi-devo&label=PROFILE+VIEWS&color=red&style=for-the-badge"/>
 
 </div>
 
@@ -60,13 +66,17 @@ Hello! I'm **Sivasakthi M**, an Electronics and Communication Engineering studen
 ### Programming Languages
 
 <div align="center">
+
 <img src="https://skillicons.dev/icons?i=c,java" />
+
 </div>
 
 ### Tools & Technologies
 
 <div align="center">
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,js" />
+
 </div>
 
 ### Currently Learning
@@ -81,23 +91,35 @@ Hello! I'm **Sivasakthi M**, an Electronics and Communication Engineering studen
 ## 🚀 PROJECTS
 
 ### 1. NEXORA
-- Project development and innovation.
-- Exploring technology-based solutions.
+
+- Technology-focused project.
+- Exploring innovative digital solutions.
+- Project development and implementation.
 
 ### 2. Hyperlocal Services Marketplace
+
 - Platform connecting customers with local service providers.
 - Backend: Java and Spring Boot.
 - Frontend: React.
 - Database: PostgreSQL.
 
-### 3. Home Services Booking App
+### 3. Muthu Malligai – Grocery Catalogue
+
+- Modern grocery product catalogue website.
+- Category-based product browsing.
+- Attractive product presentation.
+
+### 4. Home Services Booking App
+
 - Household issue reporting and plumber booking platform.
 - Designed to connect users with available service providers.
 
-### 4. Personal AI Chatbot
+### 5. Personal AI Chatbot
+
 - Personal chatbot designed to answer user queries.
 
-### 5. To-Do List Application
+### 6. To-Do List Application
+
 - Task management application for organizing daily activities.
 
 ---
@@ -138,13 +160,13 @@ Hello! I'm **Sivasakthi M**, an Electronics and Communication Engineering studen
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sivasakthi-devo&show_icons=true&theme=radical&hide_border=true&title_color=FF6B75&icon_color=FF8E9E"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sivasakthi-devo&show_icons=true&theme=transparent&title_color=FF3030&icon_color=FF3030&text_color=FFFFFF&border_color=FF3030"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivasakthi-devo&layout=compact&theme=radical&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivasakthi-devo&layout=compact&theme=transparent&title_color=FF3030&text_color=FFFFFF&border_color=FF3030"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=sivasakthi-devo&theme=radical&hide_border=true"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=sivasakthi-devo&theme=dark&ring=FF3030&fire=FF3030&currStreakLabel=FF3030&border=FF3030"/>
 
 </div>
 
@@ -154,7 +176,7 @@ Hello! I'm **Sivasakthi M**, an Electronics and Communication Engineering studen
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sivasakthi-devo/sivasakthi-devo/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
+<img src="https://raw.githubusercontent.com/sivasakthi-devo/sivasakthi-devo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
@@ -165,11 +187,11 @@ Hello! I'm **Sivasakthi M**, an Electronics and Communication Engineering studen
 <div align="center">
 
 <a href="https://github.com/sivasakthi-devo">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://linkedin.com/in/sivasakthi-m-20735a3a8">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-red?style=for-the-badge&logo=linkedin"/>
 </a>
 
 </div>
@@ -178,10 +200,10 @@ Hello! I'm **Sivasakthi M**, an Electronics and Communication Engineering studen
 
 <div align="center">
 
-### 💡 EXPLORE. BUILD. INNOVATE.
+# <span style="color:#FF3030;">SIVASAKTHI M</span>
 
-**Thanks for visiting my GitHub profile!**
+### ✨ EXPLORE. BUILD. INNOVATE.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF416C,100:FF8E9E&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100:FF3030&height=130&section=footer"/>
 
 </div>
