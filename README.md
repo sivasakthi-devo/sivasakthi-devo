@@ -1,89 +1,127 @@
+<!-- =============== HEADER =============== -->
+
 <div align="center">
 
-<!-- PROFILE PHOTO -->
-<img src="https://raw.githubusercontent.com/sivasakthi-devo/sivasakthi-devo/main/assets/profile.jpg" width="200" alt="Sivasakthi M - Profile Photo" />
+# SIVASAKTHI M
 
-# <span style="color:#ff3030">SIVASAKTHI M</span>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=700&color=FF3030&center=true&vCenter=true&width=850&height=55&lines=Aspiring+VLSI+Designer;IoT+Enthusiast;Aspiring+Full+Stack+Developer;Web+Development+Learner;Embedded+Systems+Enthusiast;C+Programmer;Java+Programmer;Verilog+HDL+Learner" />
 
-### ECE STUDENT | TECH ENTHUSIAST
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=FF3030&center=true&vCenter=true&width=650&lines=Electronics+%26+Communication+Engineering;Aspiring+VLSI+Engineer;Embedded+Systems+Enthusiast;IoT+Explorer;Explore.+Build.+Innovate." />
-
-<br/>
-
-**Explore. Build. Innovate.**
-
-[![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sivasakthi-devo)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=red)](https://www.linkedin.com/in/sivasakthi-m-20735a3a8/)
-[![Profile Views](https://komarev.com/ghpvc/?username=sivasakthi-devo&color=red&style=for-the-badge)](https://github.com/sivasakthi-devo)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=1000&color=FF3030&center=true&vCenter=true&width=500&height=40&lines=EXPLORE.+BUILD.+INNOVATE." />
 
 </div>
 
 ---
 
-<h2 align="center">🔴 ABOUT ME</h2>
+## 👨‍💻 ABOUT ME
 
-Hello! I'm **Sivasakthi M**, an Electronics and Communication Engineering student passionate about technology, innovation and problem-solving.
+🎓 Electronics and Communication Engineering Student
 
-I'm interested in exploring the connection between hardware and software and developing practical engineering projects.
+I'm an aspiring engineer passionate about connecting hardware and software through innovation, technology and practical engineering.
 
-- 🎓 Electronics and Communication Engineering Student
-- 💻 Interested in VLSI and Embedded Systems
-- 🔌 Exploring Internet of Things (IoT)
-- ⚡ Learning C, Java and Verilog HDL
-- 🚀 Interested in innovative hardware and software projects
+- 🔬 Exploring VLSI Design and Digital Electronics.
+- ⚡ Learning Verilog HDL and Hardware Modeling.
+- 🌐 Exploring Internet of Things (IoT).
+- 💻 Programming with C and Java.
+- 🧩 Exploring Full Stack and Web Development.
+- 🛠️ Interested in Embedded Systems.
+- 🚀 Building projects and strengthening problem-solving skills.
 
 ---
 
-<h2 align="center">⚡ TECHNICAL SKILLS</h2>
+## ⚙️ TECHNICAL SKILLS
+
+### 💻 Programming Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=c,java" />
+</p>
+
+### 🔬 Core Technologies
+
+<p align="center">
+<img src="https://img.shields.io/badge/VLSI-Design-8B0000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Verilog-HDL-B22222?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Embedded-Systems-111111?style=for-the-badge" />
+<img src="https://img.shields.io/badge/IoT-Technology-8B0000?style=for-the-badge" />
+</p>
+
+### 🌐 Development Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,spring,git,github,vscode" />
+</p>
+
+---
+
+## 🚀 PROJECTS
+
+### 01. 🏪 Hyperlocal Services Marketplace
+
+**Tech Stack:** Java | Spring Boot | React | PostgreSQL
+
+- Developing a platform connecting customers with local service providers.
+- Implementing backend APIs and database integration.
+- Exploring authentication, authorization and secure application architecture.
+
+### 02. 🚀 NEXORA
+
+**Project Focus:** Innovation | Technology | Software Development
+
+- Exploring innovative software solutions.
+- Focusing on modern application development and user experience.
+- Building practical technical skills through project development.
+
+### 03. 🤖 Local RAG-Based AI Chatbot
+
+**Tech Focus:** Python | RAG | LLM | Vector Search
+
+- Exploring Retrieval-Augmented Generation.
+- Learning to build a chatbot using custom knowledge sources.
+- Interested in local execution and context-aware responses.
+
+---
+
+## 🧠 PROBLEM SOLVING
 
 <div align="center">
 
-![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=red)
-![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=red)
-![Verilog](https://img.shields.io/badge/Verilog-000000?style=for-the-badge&logoColor=red)
-![Arduino](https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino&logoColor=red)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=red)
+<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME/">
+<img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FF3030?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
+
+**Strengthening logical thinking, algorithmic skills and programming fundamentals through consistent problem-solving.**
+
+</div>
+
+<!-- Replace YOUR_LEETCODE_USERNAME with your actual LeetCode username -->
+
+---
+
+## 📊 GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sivasakthi-devo&show_icons=true&theme=dark&hide_border=true&title_color=FF3030&icon_color=FF3030" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivasakthi-devo&layout=compact&theme=dark&hide_border=true&title_color=FF3030" />
+
+<img width="95%" src="https://streak-stats.demolab.com?user=sivasakthi-devo&theme=dark&hide_border=true&ring=FF3030&fire=FF3030&currStreakLabel=FF3030" />
 
 </div>
 
 ---
 
-<h2 align="center">🚀 MY INTERESTS</h2>
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
-| Area | Interest |
-|:---:|:---|
-| 🔴 | VLSI Design |
-| ⚡ | Embedded Systems |
-| 🔌 | Internet of Things |
-| 💻 | Programming |
-| 🚀 | Technology Innovation |
+<a href="https://linkedin.com/in/sivasakthi-m-20735a3a8">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-FF3030?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-</div>
-
----
-
-<h2 align="center">📊 GITHUB STATISTICS</h2>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sivasakthi-devo&show_icons=true&theme=dark&bg_color=000000&title_color=ff3030&icon_color=ff3030&border_color=ff3030" width="95%" />
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivasakthi-devo&layout=compact&theme=dark&bg_color=000000&title_color=ff3030&border_color=ff3030" />
-
-</div>
-
----
-
-<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sivasakthi-devo/sivasakthi-devo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+<a href="https://github.com/sivasakthi-devo">
+<img src="https://img.shields.io/badge/GitHub-Follow-111111?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
@@ -91,10 +129,8 @@ I'm interested in exploring the connection between hardware and software and dev
 
 <div align="center">
 
-### 🔥 EXPLORE. BUILD. INNOVATE.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=1000&color=FF3030&center=true&vCenter=true&width=600&height=40&lines=ENGINEER+IN+PROGRESS;LEARN.+CREATE.+EVOLVE.;TURNING+IDEAS+INTO+ENGINEERING+SOLUTIONS." />
 
-**Thanks for visiting my GitHub profile!**
-
-<sub>Designed with passion by Sivasakthi M</sub>
+**⚡ Code the Future | Engineer the Possibilities ⚡**
 
 </div>
